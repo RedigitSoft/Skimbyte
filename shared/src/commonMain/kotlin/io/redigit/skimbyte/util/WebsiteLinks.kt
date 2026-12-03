@@ -6,8 +6,6 @@ package io.redigit.skimbyte.util
  * constant rather than the `local.properties`-backed `BackendConfig`.
  */
 object WebsiteLinks {
-    // TODO: replace once the GitHub remote exists and Pages is live
-    //  (the Pages custom domain; see website/CNAME).
     const val SITE_BASE_URL: String = "https://skimbyte.com"
 
     /** The hosted copy of PRIVACY.md (`docs-site/privacy.md`, served by MkDocs as a directory). */
